@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.StudentManagement"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/white</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/black</item>
+
+        <!-- Focus / Cursor -->
+        <item name="colorControlActivated">@color/black</item>
+
+    </style>
+
+    <style name="Theme.StudentManagement"
+        parent="Base.Theme.StudentManagement" />
+
+</resources>

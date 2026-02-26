@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.StudentManagement"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary color change -->
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/white</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/black</item>
+
+        <!-- Cursor / Selection -->
+        <item name="colorControlActivated">@color/black</item>
+        <item name="android:textCursorDrawable">@null</item>
+        <item name="android:textSelectHandle">@drawable/custom_cursor</item>
+
+    </style>
+
+    <style name="Theme.StudentManagement"
+        parent="Base.Theme.StudentManagement" />
+
+</resources>
