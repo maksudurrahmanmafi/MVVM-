@@ -8,11 +8,11 @@ android {
     buildFeatures{
         viewBinding= true
     }
-    namespace = "com.example.roomdatabase"
+    namespace = "com.example.studentmanagement"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.roomdatabase"
+        applicationId = "com.example.studentmanagement"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

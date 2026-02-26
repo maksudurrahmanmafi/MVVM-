@@ -8,8 +8,8 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.ViewModelProvider
-import com.example.roomdatabase.R
-import com.example.roomdatabase.databinding.ActivityAddBinding
+import com.example.studentmanagement.R
+import com.example.studentmanagement.databinding.ActivityAddBinding
 
 
 class AddActivity : AppCompatActivity() {
@@ -68,8 +68,8 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.ViewModelProvider
-import com.example.roomdatabase.R
-import com.example.roomdatabase.databinding.ActivityAddBinding
+import com.example.studentmanagement.R
+import com.example.studentmanagement.databinding.ActivityAddBinding
 
 
 class AddActivity : AppCompatActivity() {

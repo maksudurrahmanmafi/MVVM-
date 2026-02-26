@@ -9,8 +9,8 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.example.roomdatabase.R
-import com.example.roomdatabase.databinding.ActivityProfileListBinding
+import com.example.studentmanagement.R
+import com.example.studentmanagement.databinding.ActivityProfileListBinding
 
 
 class ProfileListActivity : AppCompatActivity() {
@@ -82,13 +82,15 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.example.roomdatabase.R
-import com.example.roomdatabase.databinding.ActivityProfileListBinding
+import com.example.studentmanagement.R
+import com.example.studentmanagement.databinding.ActivityProfileListBinding
 
 class ProfileListActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityProfileListBinding
     private lateinit var viewModel: ProfileViewModel
+
+
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -101,6 +103,8 @@ class ProfileListActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        val user = intent.getStringExtra("username")
+        binding.userTV.setText("Hello $user")
 
         viewModel = ViewModelProvider(this)[ProfileViewModel::class.java]
 

@@ -6,7 +6,7 @@ import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import androidx.viewbinding.ViewBinding
-import com.example.roomdatabase.databinding.ProfileListBinding
+import com.example.studentmanagement.databinding.ProfileListBinding
 
 
 class ProfileAdapter(private val list:List<Profile>,
@@ -47,7 +47,7 @@ package com.example.studentmanagement
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.example.roomdatabase.databinding.ProfileListBinding
+import com.example.studentmanagement.databinding.ProfileListBinding
 
 
 class ProfileAdapter(
